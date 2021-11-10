@@ -103,14 +103,14 @@ Payment methods can be sorted. This order will be used for displaying the paymen
 
 #### Description Field
 The description field is used to generate a description for payments created with the Payment API. String interpolation is used to generate a unique description for each payment.
-|ID|Description|
-|---|---|
-|{orderNumber}|The Salesforce order number (dw.order.Order.orderNo)|
-|{storeName}|The site name configured under: **Administration -> Sites -> Manage Sites -> (Click on site) -> Name**|
-|{order.reference}|The order reference (dw.order.Order.customerOrderReference)|
-|{customer.firstname}|The billing address first name (dw.order.OrderAddress.firstName)|
-|{customer.lastname}|The billing address last name (dw.order.OrderAddress.lastName)|
-|{customer.company}|The billing address company (dw.order.OrderAddress.companyName)|
+| ID                   | Description                                                                                            |
+| -------------------- | ------------------------------------------------------------------------------------------------------ |
+| {orderNumber}        | The Salesforce order number (dw.order.Order.orderNo)                                                   |
+| {storeName}          | The site name configured under: **Administration -> Sites -> Manage Sites -> (Click on site) -> Name** |
+| {order.reference}    | The order reference (dw.order.Order.customerOrderReference)                                            |
+| {customer.firstname} | The billing address first name (dw.order.OrderAddress.firstName)                                       |
+| {customer.lastname}  | The billing address last name (dw.order.OrderAddress.lastName)                                         |
+| {customer.company}   | The billing address company (dw.order.OrderAddress.companyName)                                        |
 
 ![Paymentmethods Description Field](images/paymentmethod_description_field.png)
 
@@ -142,13 +142,13 @@ For more information about the voucher payment method visit: https://help.mollie
 
 #### QR code feature
 
-The QR code feature can be enabled on the Mollie settings page located at Merchant Tools -> Site Preferences -> Mollie Settings. After enabling the general setting, the payment processor of the payment method located at Merchant Tools -> Ordering -> Payment Methods has to be changed to MOLLIE_ECOM_QR.
+The QR code feature can be enabled on the Mollie settings page located at **Merchant Tools -> Site Preferences -> Mollie Settings**. After enabling the general setting, the payment processor of the payment method located at **Merchant Tools -> Ordering -> Payment Methods** has to be changed to **MOLLIE_ECOM_QR**.
 
 ![Payment Methods QR Code](images/paymentmethods_qr_code.png)
 
 After selecting a payment method that is supported (bancontact) and placing the order, the QR code modal will show. Once the user scans the QR code and the payment is completed, the user will be redirected to the SFCC confirmation page.
 
-*Note that the QR code feature is only supported on the Payments API. For now only bancontact has QR code support, iDeal and bank transfer support will be added in one of the upcoming releases.*
+<span class="color-red">*Note that the QR code feature is only supported on the Payments API. For now only bancontact has QR code support, iDeal and bank transfer support will be added in one of the upcoming releases.*</span>
 
 For more information about the QR code feature visit: https://docs.mollie.com/payments/qr-codes
 
@@ -156,4 +156,13 @@ For more information about the QR code feature visit: https://docs.mollie.com/pa
 
 #### Remaining attributes & settings
 
-There are also some custom attributes available on the payment methods. Note that these payment specific attributes overwrite the general settings located under: Merchant Tools -> Site Preferences -> Mollie Settings
+There are also some custom attributes available on the payment methods.
+
+*Note that these payment specific attributes overwrite the general settings located under: Merchant Tools -> Site Preferences -> Mollie Settings*
+
+| ID                                        | Type            | Description                                                                                                                                                                                  |
+| ----------------------------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Payment method ID (molliePaymentMethodId) | String          | The payment id from Mollie                                                                                                                                                                   |
+| Order expiry days (mollieOrderExpiryDays) | Enum-of-strings | expiry days for orders created with the Orders API.                                                                                                                                          |
+| Method (mollieEnabledTransactionAPI)      | Enum-of-strings | enabled method API (Orders/Payment). Read more about the differences between the Payment and Orders API: https://docs.mollie.com/orders/why-use-orders                                       |
+| Product category (mollieProductCategory)  | Enum-of-strings | Product category being used for the voucher payment method (meal/eco/gift). Read more about the voucher payment method here: https://help.mollie.com/hc/en-us/sections/360004838160-Vouchers |
