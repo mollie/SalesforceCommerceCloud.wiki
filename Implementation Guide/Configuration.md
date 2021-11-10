@@ -1,5 +1,5 @@
 # Configuration
-## Configure Mollie Preferences {#configration}
+## Configure Mollie Preferences
 After importing the data, the Mollie settings dashboard is available. This dashboard contains all global Mollie settings and is located under:  **Merchant Tools -> Site Preferences -> Mollie Settings.**
 
 ![Configure Mollie Preferences](../images/configure_mollie_preferences.png)
