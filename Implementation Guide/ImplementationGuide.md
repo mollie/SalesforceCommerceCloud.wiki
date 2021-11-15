@@ -7,5 +7,5 @@ Open the project follow the steps:
 * Upload the cartridges to the Business Manager
 
 ## Setup & Configure
-### [Setup Business Manager](SetupBusinessManager)
-### [Configuration](Configuration)
+* ### [Setup Business Manager](SetupBusinessManager)
+* ### [Configuration](Configuration)

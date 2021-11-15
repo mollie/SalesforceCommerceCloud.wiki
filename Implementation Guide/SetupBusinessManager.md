@@ -1,5 +1,5 @@
-## Setup of Business Manager
-### Setup Storefront Cartridges
+# Setup of Business Manager
+## Setup Storefront Cartridges
 The first thing to do is to setup the Storefront cartridges. The plugin exists out of 3 storefront cartridges. These cartridges will need to be added to Cartridge Path of the required Storefront Site(s).
 
 | Name                | Purpose                                                                                         |
@@ -14,7 +14,7 @@ It is important to add the cartridges in the following order. Insert these cartr
 | ---------------------------------------------- |
 | mollie_sfra_changes:int_mollie_sfra:int_mollie |
 
-### Setup Business Manager Cartridges
+## Setup Business Manager Cartridges
 When this is done, it is time to setup the Business Manager cartridges. There are 2 cartridges that you will need to be added to the cartridge path for the Business Manager.
 
 | Name                | Purpose                                                                                                                                                                                                                                                                                                                                                                       |
@@ -29,7 +29,7 @@ It is important to add the cartridges in the following order.
 | ---------------------------------------- |
 | bm_mollie:int_mollie:app_storefront_base |
 
-### Import Data
+## Import Data
 The project also contains a data folder. This data folder contains jobs, custom attributes, services, payment processors and payment method required.
 
 To import the data, follow the next steps:
