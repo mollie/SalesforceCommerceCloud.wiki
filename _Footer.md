@@ -1,0 +1,1 @@
+The [Mollie Payments](https://www.mollie.com/en) extension is developed by [Forward](https://forward.eu/).
