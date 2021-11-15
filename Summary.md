@@ -1,4 +1,3 @@
-# Summary
 This LINK cartridge is the official Mollie Commerce Cloud LINK integration.
 You can find more information about Mollie here: https://www.mollie.com/. It is required to create an account and fill in the required settings before going live. There is always an option to create a free test account here: https://www.mollie.com/dashboard/signup?lang=en.
 

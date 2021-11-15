@@ -1,4 +1,3 @@
-# Order Overview
 You can find a list of all orders under: **Merchant Tools -> Ordering -> Orders**
 
 ## Advanced filtering

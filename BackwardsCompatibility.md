@@ -1,6 +1,4 @@
-# Backwards compatibility
-
-By doing some minor code changes, the cartridge also supports versions < 6.0.0. The required code changes are marked with comments.
+‡By doing some minor code changes, the cartridge also supports versions < 6.0.0. The required code changes are marked with comments.
 
 Example:
 ```Javascript

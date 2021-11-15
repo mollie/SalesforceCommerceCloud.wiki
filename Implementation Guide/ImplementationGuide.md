@@ -1,4 +1,3 @@
-# Implementation Guide
 The LINK integration was developed using Visual Studio Code together with the prophet plugin.
 Open the project follow the steps:
 * Make sure that node and npm are installed

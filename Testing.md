@@ -1,9 +1,7 @@
-# Testing
-
 Configure the settings located under Merchant Tools  Site Preferences  Mollie Settings accordingly. Make sure the following settings are configured according to your Mollie account:
 1. Environment
    * Set to “TEST” when testing with a Mollie test API key, “LIVE” for a production API key
-3. API Key Test
+2. API Key Test
    * The test token found on your Mollie dashboard
 3. API Key Live
    * The token found on your Mollie dashboard
@@ -11,7 +9,7 @@ Configure the settings located under Merchant Tools  Site Preferences  Mol
    * The Profile ID found on your Mollie dashboard
 5. Default Method
    * The default enabled method API (Orders/Payment)
-1. Default order expiry days
+6. Default order expiry days
    * The default expiry days for orders created with the Orders API
 7. Use Single Click Payments for Credit Cards
    * Set to true when you want to enable Single Click payments

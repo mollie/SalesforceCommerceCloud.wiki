@@ -1,5 +1,3 @@
-# Customer Service Center Actions
-
 The following actions can only be made on the Customer Service Center page located under: **Merchant Tools -> Ordering -> Customer Service Center**. This actions cannot be found under the normal order or payment overview located under: **Merchant Tools -> Ordering -> Orders**.
 
 Make sure to assign the correct user rights to the correct roles.

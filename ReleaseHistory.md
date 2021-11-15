@@ -1,5 +1,3 @@
-# Release History
-
 |Certified Version|Version|Date|Changes|
 |---|---|---|---|
 |1.0.0-beta||2021-06-23|Initial Release|

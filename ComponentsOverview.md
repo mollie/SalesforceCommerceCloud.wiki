@@ -1,4 +1,3 @@
-# Components Overview
 ## Functional Overview
 Mollie provides an easy way to integrate with a wide range of payment methods and wallets. The integration makes use of REST API calls to Mollie. Commerce Cloud will then handle the responses and will process orders.
 It is also possible to handle payment cancels, refunds and shipments in the Commerce Cloud Customer Service Center.

@@ -1,4 +1,3 @@
-# Setup of Business Manager
 ## Setup Storefront Cartridges
 The first thing to do is to setup the Storefront cartridges. The plugin exists out of 3 storefront cartridges. These cartridges will need to be added to Cartridge Path of the required Storefront Site(s).
 

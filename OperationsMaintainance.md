@@ -1,4 +1,3 @@
-# Operations, Maintainance
 ## Data Storage
 Data is stored on multiple locations.
 * System Objects
