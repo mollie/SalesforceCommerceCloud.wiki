@@ -3,5 +3,5 @@ Integration will require a Commerce Cloud developer that is familiar with SFRA a
 
 ## Business Manager
 * ### [Summary](Summary)
-* ### [Customer Service Center actions](CustomerServiceCenterActions)
+* ### [Customer Service Center actions](Customer-Service-Center-Actions)
 * ### [Jobs](Jobs)
