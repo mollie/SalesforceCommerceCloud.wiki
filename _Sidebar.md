@@ -1,7 +1,6 @@
 # Table of Contents
 
-*
-* [Summary](Summary)
+* [Home](Home)
 * [Component Overview](Components-Overview)
 * [Implementation Guide](Implementation-Guide)
   * [Setup Business Manager](Setup-Business-Manager)
