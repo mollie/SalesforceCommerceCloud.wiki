@@ -1,7 +1,7 @@
 ## Configure Mollie Preferences
 After importing the data, the Mollie settings dashboard is available. This dashboard contains all global Mollie settings and is located under:  **Merchant Tools -> Site Preferences -> Mollie Settings.**
 
-![Configure Mollie Preferences](../images/configure_mollie_preferences.png)
+![Configure Mollie Preferences](images/configure_mollie_preferences.png)
 
 These are all the settings that all configurable. Make sure to create an API user in the Mollie back office.
 
@@ -22,7 +22,7 @@ These are all the settings that all configurable. Make sure to create an API use
 It is necessary to configure the correct Mollie service credentials.
 1. Go to **Administration -> Operations -> Services**
 2. If the import was successful, you should see the following services
-![Services Overview](../images/services_overview.png)
+![Services Overview](images/services_overview.png)
 3. Go to the **Mollie Credentials**
 4. Fill in the correct URL 
 
@@ -31,7 +31,7 @@ It is necessary to configure the correct Mollie service credentials.
 Validate that the payments methods were imported correctly.
 1. Go to **Merchant Tools -> Ordering -> Payment Methods**
 2. There should be a list that contains the following payment methods
-![Paymentmethods Overview](../images/paymentmethod_overview.png)
+![Paymentmethods Overview](images/paymentmethod_overview.png)
 3. These payment methods should be linked to the **MOLLIE_ECOM_DEFAULT** payment processor. If the payment method uses Mollie components use **MOLLIE_ECOM_CREDIT** instead. For QR code support (bancontact) use the **MOLLIE_ECOM_QR** payment processor.
 
 ### Localizing payment methods
@@ -41,7 +41,7 @@ The following fields are localizable:
 1. Name
 2. Description
 
-![Paymentmethods Details](../images/paymentmethod_details.png)
+![Paymentmethods Details](images/paymentmethod_details.png)
 
 ### Sorting payment methods
 Payment methods can be sorted. This order will be used for displaying the payment methods in the checkout. Take the following steps to change the order of the payment methods:
@@ -50,7 +50,7 @@ Payment methods can be sorted. This order will be used for displaying the paymen
 3. Click on Sort Order again
 4. Click on Apply
 
-![Paymentmethods Details](../images/paymentmethod_sorting.png)
+![Paymentmethods Details](images/paymentmethod_sorting.png)
 
 ### Description Field
 The description field is used to generate a description for payments created with the Payment API. String interpolation is used to generate a unique description for each payment.
@@ -63,7 +63,7 @@ The description field is used to generate a description for payments created wit
 | {customer.lastname}  | The billing address last name (dw.order.OrderAddress.lastName)                                         |
 | {customer.company}   | The billing address company (dw.order.OrderAddress.companyName)                                        |
 
-![Paymentmethods Description Field](../images/paymentmethod_description_field.png)
+![Paymentmethods Description Field](images/paymentmethod_description_field.png)
 
 Example order:
 * First name: John
@@ -96,7 +96,7 @@ For more information about the voucher payment method visit: https://help.mollie
 
 The QR code feature can be enabled on the Mollie settings page located at **Merchant Tools -> Site Preferences -> Mollie Settings**. After enabling the general setting, the payment processor of the payment method located at **Merchant Tools -> Ordering -> Payment Methods** has to be changed to **MOLLIE_ECOM_QR**.
 
-![Payment Methods QR Code](../images/paymentmethods_qr_code.png)
+![Payment Methods QR Code](images/paymentmethods_qr_code.png)
 
 After selecting a payment method that is supported (bancontact) and placing the order, the QR code modal will show. Once the user scans the QR code and the payment is completed, the user will be redirected to the SFCC confirmation page.
 
@@ -104,7 +104,7 @@ After selecting a payment method that is supported (bancontact) and placing the 
 
 For more information about the QR code feature visit: https://docs.mollie.com/payments/qr-codes
 
-![Payment Methods Storefront QR Code](../images/paymentmethods_storefront_qr_code.png)
+![Payment Methods Storefront QR Code](images/paymentmethods_storefront_qr_code.png)
 
 ### Remaining attributes & settings
 
