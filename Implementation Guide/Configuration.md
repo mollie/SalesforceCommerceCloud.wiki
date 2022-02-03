@@ -94,7 +94,9 @@ For more information about the voucher payment method visit: https://help.mollie
 
 ### QR code feature
 
-The QR code feature can be enabled on the Mollie settings page located at **Merchant Tools -> Site Preferences -> Mollie Settings**. After enabling the general setting, the payment processor of the payment method located at **Merchant Tools -> Ordering -> Payment Methods** has to be changed to **MOLLIE_ECOM_QR**.
+The QR code feature can be enabled on the Mollie settings page located at **Merchant Tools -> Site Preferences -> Mollie Settings**. 
+After enabling the general setting, make sure the MOLLIE_ECOM_QR payment processor is available in **Merchant Tools -> Ordering -> Payment Processors. This processor is used to be assigned to QR code payment methods. 
+At last, make sure the QR code payment method is configured in **Merchant Tools -> Ordering -> Payment Methods** by assigning supported payment methods with the QR payment processor. 
 
 ![Payment Methods QR Code](images/paymentmethods_qr_code.png)
 
