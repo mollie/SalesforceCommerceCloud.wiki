@@ -23,6 +23,7 @@ The following payment methods are supported by default:
 
 The following wallets are supported by default:
 * Apple Pay
+* Apple Pay Direct
 
 ## Use Cases
 * As a customer, complete a checkout processes using the Mollie payment methods with the ability to remember your card data when logged in.
@@ -39,6 +40,7 @@ The following Mollie API’s are (partially) supported:
 * Orders API
 * Shipment API
 * Customers API
+* Wallets API
 
 ## Compatibility
 Sitegenesis: Not supported
