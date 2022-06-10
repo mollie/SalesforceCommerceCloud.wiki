@@ -98,6 +98,17 @@ Example order:
 
 The description can be found under: **Merchant Tools -> Ordering -> Orders -> (select order) -> Payment tab.**
 
+### Show Payment Methods based on certain criteria
+You can determine which payment methods need to be shown when by editing the following criteria:
+* Countries (will be matched with the billing country)
+* Currencies
+* Customer Group
+* Payment Ranges
+
+Have a look at the [payment methods on Mollie](https://www.mollie.com/en/payments) here to know how to configure them.
+
+![Payment Method Details Criteria](images/images/paymentmethod_details_criteria.png)
+
 ### Pay after delivery payment methods
 Pay after delivery payment methods
 Pay after delivery payment methods such as Klarna Pay later or Klarna Slice it require the Orders API and cannot be used with the Payments API. This is because Klarna needs the order information to do a risk assessment.
