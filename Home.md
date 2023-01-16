@@ -11,15 +11,15 @@ The LINK cartridge was build and tested with SFRA version 6.0.0 and B2C Commerce
 ## SFRA Mollie LINK Integration
 * ### [[Home|Home]]
 * ### [[Component Overview|Components-Overview]]
-* ### [Implementation Guide](./Implementation-Guide)
-  * #### [Setup Business Manager](./Implementation%20Guide/Setup-Business-Manager)
-  * #### [Configuration](./Implementation%20Guide/Configuration)
-* ### [Testing](./Testing)
-* ### [Operations and Maintainance](./Operations-and-Maintainance)
-* ### [User Guide](./User-Guide)
-  * #### [Order Overview](./User%20Guide/Order-Overview)
-  * #### [Customer Service Center Actions](./User%20Guide/Customer-Service-Center-Actions)
-  * #### [Jobs](./User%20Guide/Jobs)
-* ### [Backwards Compatibility](./Backwards-Compatibility)
-* ### [Known Issues](./Known-Issues)
-* ### [Release History](./Release-History)
+* ### [[Implementation Guide|Implementation-Guide]]
+  * #### [[Setup Business Manager|Setup-Business-Manager]]
+  * #### [[Configuration|Configuration]]
+* ### [[Testing|Testing]]
+* ### [[Operations and Maintainance|Operations-and-Maintainance]]
+* ### [[User Guide|User-Guide]]
+  * #### [[Order Overview|Order-Overview]]
+  * #### [[Customer Service Center Actions|Customer-Service-Center-Actions]]
+  * #### [[Jobs|Jobs]]
+* ### [[Backwards Compatibility|Backwards-Compatibility]]
+* ### [[Known Issues|Known-Issues]]
+* ### [[Release History|Release-History]]
