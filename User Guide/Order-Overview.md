@@ -8,12 +8,12 @@ To perform an advanced search, take the following steps:
 4. Fill in the attribute value
 5. Click Find
 
-![User Guide 1](images/userguide_bm_1.png)
+![User Guide 1](../images/userguide_bm_1.png)
 
 ## Attributes
 The **Attributes** tab contains the custom attributes that are related to Mollie payments created with the Orders API.
 
-![User Guide 2](images/userguide_bm_2.png)
+![User Guide 2](../images/userguide_bm_2.png)
 
 | ID                                            | Type            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | --------------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -26,7 +26,7 @@ The **Attributes** tab contains the custom attributes that are related to Mollie
 ## Payment
 The **Payment** tab contains the Salesforce payment details and custom attributes that are related to Mollie payments created with the Mollie Payment API.
 
-![User Guide 3](images/userguide_bm_3.png)
+![User Guide 3](../images/userguide_bm_3.png)
 
 | ID                                                    | Type   | Description                                                                  |
 | ----------------------------------------------------- | ------ | ---------------------------------------------------------------------------- |
