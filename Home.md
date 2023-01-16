@@ -9,8 +9,8 @@ More information to get started: https://www.mollie.com/en/developers. More info
 The LINK cartridge was build and tested with SFRA version 6.0.0 and B2C Commerce version 21.6 (Compatibility Mode: 21.2)
 
 ## SFRA Mollie LINK Integration
-* ### [Home](./Home)
-* ### [Component Overview](./Components-Overview)
+* ### [Home](/Home)
+* ### [Component Overview](/Components-Overview)
 * ### [Implementation Guide](./Implementation-Guide)
   * #### [Setup Business Manager](./Implementation%20Guide/Setup-Business-Manager)
   * #### [Configuration](./Implementation%20Guide/Configuration)
