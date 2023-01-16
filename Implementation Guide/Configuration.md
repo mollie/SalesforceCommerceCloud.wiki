@@ -107,7 +107,7 @@ You can determine which payment methods need to be shown when by editing the fol
 
 Have a look at the [payment methods on Mollie](https://www.mollie.com/en/payments) here to know how to configure them.
 
-![Payment Method Details Criteria](images/images/paymentmethod_details_criteria.png)
+![Payment Method Details Criteria](images/paymentmethod_details_criteria.png)
 
 ### Pay after delivery payment methods
 Pay after delivery payment methods
