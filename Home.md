@@ -11,12 +11,12 @@ The LINK cartridge was build and tested with SFRA version 6.0.0 and B2C Commerce
 ## SFRA Mollie LINK Integration
 * ### [[Home|Home]]
 * ### [[Component Overview|Components-Overview]]
-* ### Implementation Guide
+* ### [[Implementation Guide|Implementation-Guide]]
   * #### [[Setup Business Manager|Setup-Business-Manager]]
   * #### [[Configuration|Configuration]]
 * ### [[Testing|Testing]]
 * ### [[Operations and Maintainance|Operations-and-Maintainance]]
-* ### User Guide
+* ### [[User Guide|User-Guide]]
   * #### [[Order Overview|Order-Overview]]
   * #### [[Customer Service Center Actions|Customer-Service-Center-Actions]]
   * #### [[Jobs|Jobs]]
