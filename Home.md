@@ -6,7 +6,9 @@ This LINK cartridge is the official Mollie Commerce Cloud LINK integration. You 
 
 More information to get started: https://www.mollie.com/en/developers. More information about the JSON API: https://docs.mollie.com/reference/v2/payments-api/create-payment. More information about general integration: https://github.com/mollie This is handy to get a general idea of what Mollie is capable of.
 
-The LINK cartridge was build and tested with SFRA version 6.0.0 and B2C Commerce version 21.6 (Compatibility Mode: 21.2)
+The LINK cartridge was build and tested with SFRA version 6.0.0 and B2C Commerce version 21.6 (Compatibility Mode: 21.2).
+
+Please find the official Mollie documentation [here](https://help.mollie.com/hc/en-us/sections/12792749516306-Mollie-for-Salesforce).
 
 ## SFRA Mollie LINK Integration
 * ### [[Home|Home]]
