@@ -8,25 +8,25 @@ To perform an advanced search, take the following steps:
 4. Fill in the attribute value
 5. Click Find
 
-![User Guide 1](../images/userguide_bm_1.png)
+![User Guide 1](images/userguide_bm_1.png)
 
 ## Attributes
 The **Attributes** tab contains the custom attributes that are related to Mollie payments created with the Orders API.
 
-![User Guide 2](../images/userguide_bm_2.png)
+![User Guide 2](images/userguide_bm_2.png)
 
 | ID                                            | Type            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | --------------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Mollie order ID (mollieOrderId)               | String          | Mollie order ID for payments created with the Orders API                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | Mollie order status (mollieOrderStatus)       | String          | Mollie order status for payments created with the Orders API                                                                                                                                                                                                                                                                                                                                                                                                                |
-| Used Method (mollieUsedTransactionAPI)        | String          | The used API method to create this payment, this can either be order or payment                                                                                                                                                                                                                                                                                                                                                                                             |
+| Used Method (mollieUsedTransactionAPI)        | String          | The used API method to create this payment, this can either be order or payment. ORDERS API = DEPRECATED! Move to the Payments API.                                                                                                                                                                                                                                                                                                                                                                                             |
 | Refund status                                 | Enum of strings | The refund status of the order this attribute can contain the following values: <ul><li>REFUND_STATUS_NOTREFUNDED</li><li>REFUND_STATUS_PARTREFUNDED</li><li>REFUND_STATUS_REFUNDED</li></ul>                                                                                                                                                                                                                                                                               |
 | Order is authorized (mollieOrderIsAuthorized) | Boolean         | <p>Some payment methods support authorizations. This means that a consumer can authorize a payment, but it will not be executed immediately. It will give us all the needed information to process the payment at a later point. </p><p>This execution is called a capture. If the payment method supports authorizations, the consumer will authorize a payment when the order is created. If the authorization is successful, the order will have status authorized. </p> |
 
 ## Payment
 The **Payment** tab contains the Salesforce payment details and custom attributes that are related to Mollie payments created with the Mollie Payment API.
 
-![User Guide 3](../images/userguide_bm_3.png)
+![User Guide 3](images/userguide_bm_3.png)
 
 | ID                                                    | Type   | Description                                                                  |
 | ----------------------------------------------------- | ------ | ---------------------------------------------------------------------------- |

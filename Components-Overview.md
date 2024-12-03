@@ -37,10 +37,11 @@ The following Mollie API’s are (partially) supported:
 * Payment API
 * Methods API
 * Refunds API
-* Orders API
+* Orders API (DEPRECATED! Move to Payment API)
 * Shipment API
 * Customers API
 * Wallets API
+* Payments Link API
 
 ## Compatibility
 Sitegenesis: Not supported
