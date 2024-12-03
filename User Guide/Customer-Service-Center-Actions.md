@@ -56,3 +56,13 @@ Only orders that are OPEN/NEW/CANCELED/FAILED can be requested for a payment lin
 4. Click on Send to send the payment link to the customer.
    * Please note that Salesforce does not provide mailing, the integrator needs to implement this by extending / overwrite the b**m_mollie/cartridge/scripts/payment/paymentLink** file
 
+
+## Performing a payment capture
+Payment captures are managed by custom actions on the order itself
+1. Press the Find Order button.
+2. Select an order
+3. Press the More button on the top right corner and select Capture Payment.
+4. Only orders that are OPEN/NEW/COMPLETED and have an AUTHORIZED payment can
+be captured!
+![User Guide 11](images/userguide_bm_11.png)
+5. Click on Capture to proceed.
